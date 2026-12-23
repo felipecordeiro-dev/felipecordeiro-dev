@@ -5,7 +5,7 @@
 
 <!-- Subtítulo animado -->
 <div align="center">
-  <a href="https://github.com/Felipe-Cordeiro-98">
+  <a href="https://github.com/felipecordeiro-dev">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Java+%26+Spring+Boot+%E2%80%A2+APIs+RESTful;React+%26+Node.js+%E2%80%A2+Aplica%C3%A7%C3%B5es+Web;Kotlin+%26+Jetpack+Compose+%E2%80%A2+Mobile;Sempre+construindo+e+evoluindo+em+c%C3%B3digo" alt="Typing SVG" />
   </a>
 </div>
@@ -20,7 +20,7 @@
   <a href="mailto:felipecordeirocruz@gmail.com" title="Enviar um e-mail">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" title="Enviar e-mail" />
   </a>
-  <a href="https://github.com/Felipe-Cordeiro-98" target="_blank" title="Ver meu perfil no GitHub">
+  <a href="https://github.com/felipecordeiro-dev" target="_blank" title="Ver meu perfil no GitHub">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" title="GitHub" />
   </a>
 </div>
@@ -75,7 +75,7 @@
 ### 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Felipe-Cordeiro-98&theme=github_dark" alt="Estatísticas do GitHub de Felipe Cordeiro" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=felipecordeiro-dev&theme=github_dark" alt="Estatísticas do GitHub de Felipe Cordeiro" />
 </div>
 
 <!-- Rodapé animado -->
